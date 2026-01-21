@@ -1,0 +1,157 @@
+# ===========================================
+# BACKEND (Python/Flask)
+# ===========================================
+
+# Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/*.so
+backend/.Python
+backend/build/
+backend/develop-eggs/
+backend/dist/
+backend/downloads/
+backend/eggs/
+backend/.eggs/
+backend/lib/
+backend/lib64/
+backend/parts/
+backend/sdist/
+backend/var/
+backend/wheels/
+backend/*.egg-info/
+backend/.installed.cfg
+backend/*.egg
+backend/MANIFEST
+
+# Virtual Environment
+backend/venv/
+backend/ENV/
+backend/env/
+backend/.venv
+
+# Flask
+backend/instance/
+backend/.webassets-cache
+
+# Environment Variables (CRITICAL - Contains customer encryption keys)
+backend/.env
+backend/.env.local
+backend/.env.*.local
+
+# Testing
+backend/.coverage
+backend/htmlcov/
+backend/.pytest_cache/
+backend/.tox/
+backend/.hypothesis/
+
+# Logs
+backend/*.log
+backend/logs/
+backend/*.log.*
+
+# pyenv
+backend/.python-version
+
+# ===========================================
+# FRONTEND (React/Vite)
+# ===========================================
+
+# Dependencies
+frontend/node_modules/
+frontend/package-lock.json
+frontend/yarn.lock
+frontend/pnpm-lock.yaml
+
+# Build Output
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.cache/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Environment
+frontend/.env
+frontend/.env.local
+frontend/.env.production.local
+frontend/.env.development.local
+frontend/.env.test.local
+
+# Vite
+frontend/.vite-inspect/
+
+# Editor directories
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+frontend/.idea/
+
+# ===========================================
+# DATABASE (CRITICAL - Customer Data)
+# ===========================================
+
+# SQLite Database Files
+*.db
+*.sqlite
+*.sqlite3
+privatellm.db
+backend/*.db
+backend/*.sqlite
+
+# ===========================================
+# SECURITY (CRITICAL - Encryption Keys)
+# ===========================================
+
+# Customer Encryption Keys
+*_KEY*
+keys/
+secrets/
+*.key
+*.pem
+*.cert
+
+# ===========================================
+# GENERAL
+# ===========================================
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# Temporary Files
+*.tmp
+*.temp
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Documentation Builds
+docs/_build/
+site/
+
+# General Environment Files
+.env
+.env.local
+.env.*.local
